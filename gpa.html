@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyHub - GPA Calculator</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="gpa">
+
+  <nav class="rail" aria-label="Main">
+    <a href="index.html" class="logo"><img src="images/logo.svg" alt="" width="34" height="34"> StudyHub</a>
+    <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" data-page="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Home</span></a></li>
+        <li><a href="tasks.html" data-page="tasks"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg><span>Tasks</span></a></li>
+        <li><a href="timer.html" data-page="timer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg><span>Timer</span></a></li>
+        <li><a href="gpa.html" data-page="gpa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-5 9 5-9 5z"/><path d="M7 12v5c3 2 7 2 10 0v-5"/></svg><span>GPA</span></a></li>
+        <li><a href="contact.html" data-page="contact"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 7l9 6 9-6"/></svg><span>Contact</span></a></li>
+        <li><a href="about.html" data-page="about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg><span>About</span></a></li>
+    </ul>
+    <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">🌙</button>
+  </nav>
+
+  <main>
+    <h1>GPA Calculator</h1>
+    <p class="subtitle">Add your courses, pick a grade and see your GPA instantly.</p>
+
+    <section class="card">
+      <div class="field" style="max-width: 260px;">
+        <label for="scale">Grading scale</label>
+        <select id="scale">
+          <option value="10" selected>10-point (O, A+, A ...)</option>
+          <option value="4">4-point (A, B, C ...)</option>
+        </select>
+      </div>
+
+      <div class="course-row course-head" aria-hidden="true">
+        <div>Course name</div><div>Credits</div><div>Grade</div><div style="width:80px;"></div>
+      </div>
+      <div id="courses"></div>
+
+      <div class="error" id="gpaError"></div>
+
+      <button class="btn secondary" id="addCourse">+ Add course</button>
+      <button class="btn" id="calcBtn">Calculate GPA</button>
+      <button class="btn secondary" id="resetBtn">Reset</button>
+
+      <div class="result hidden" id="result" aria-live="polite">
+        <div>Your GPA</div>
+        <div class="big" id="gpaValue">0.00</div>
+        <div id="gpaDetail"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    &copy; <span id="year">2026</span> StudyHub &middot; Web Development Mini-Project &middot; HTML, CSS &amp; JavaScript
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/gpa.js"></script>
+</body>
+</html>

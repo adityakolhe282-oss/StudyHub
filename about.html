@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyHub - About</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="about">
+
+  <nav class="rail" aria-label="Main">
+    <a href="index.html" class="logo"><img src="images/logo.svg" alt="" width="34" height="34"> StudyHub</a>
+    <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" data-page="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Home</span></a></li>
+        <li><a href="tasks.html" data-page="tasks"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg><span>Tasks</span></a></li>
+        <li><a href="timer.html" data-page="timer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg><span>Timer</span></a></li>
+        <li><a href="gpa.html" data-page="gpa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-5 9 5-9 5z"/><path d="M7 12v5c3 2 7 2 10 0v-5"/></svg><span>GPA</span></a></li>
+        <li><a href="contact.html" data-page="contact"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 7l9 6 9-6"/></svg><span>Contact</span></a></li>
+        <li><a href="about.html" data-page="about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg><span>About</span></a></li>
+    </ul>
+    <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">🌙</button>
+  </nav>
+
+  <main>
+    <h1>About StudyHub</h1>
+    <p class="subtitle">A student productivity website built as a Web Development mini-project.</p>
+
+    <section class="card">
+      <h2>The project</h2>
+      <p>Students often juggle assignments, exams and revision with scattered tools. StudyHub brings a task manager, a Pomodoro focus timer and a GPA calculator together in one clean, responsive website. It runs entirely in the browser and saves data locally, so no account or server is needed.</p>
+      <p style="margin-top: 12px;">
+        <span class="tag">HTML5</span><span class="tag">CSS3 (variables, grid, flexbox)</span><span class="tag">JavaScript (ES6)</span><span class="tag">localStorage</span><span class="tag">Responsive design</span><span class="tag">Dark mode</span>
+      </p>
+    </section>
+
+    <h2 style="margin-top: 28px;">Our team</h2>
+    <section class="grid cols-4">
+      <article class="card member">
+        <div class="avatar">1</div>
+        <h3>Member 1</h3>
+        <p class="role">Home dashboard, navigation &amp; About page</p>
+      </article>
+      <article class="card member">
+        <div class="avatar">2</div>
+        <h3>Member 2</h3>
+        <p class="role">Task Manager</p>
+      </article>
+      <article class="card member">
+        <div class="avatar">3</div>
+        <h3>Member 3</h3>
+        <p class="role">Focus Timer</p>
+      </article>
+      <article class="card member">
+        <div class="avatar">4</div>
+        <h3>Member 4</h3>
+        <p class="role">GPA Calculator &amp; Contact form</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    &copy; <span id="year">2026</span> StudyHub &middot; Web Development Mini-Project &middot; HTML, CSS &amp; JavaScript
+  </footer>
+
+  <script src="js/common.js"></script>
+</body>
+</html>

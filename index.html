@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="StudyHub - a student productivity toolkit with a task manager, focus timer and GPA calculator.">
+  <title>StudyHub - Home</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+
+  <nav class="rail" aria-label="Main">
+    <a href="index.html" class="logo"><img src="images/logo.svg" alt="" width="34" height="34"> StudyHub</a>
+    <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" data-page="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Home</span></a></li>
+        <li><a href="tasks.html" data-page="tasks"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg><span>Tasks</span></a></li>
+        <li><a href="timer.html" data-page="timer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg><span>Timer</span></a></li>
+        <li><a href="gpa.html" data-page="gpa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-5 9 5-9 5z"/><path d="M7 12v5c3 2 7 2 10 0v-5"/></svg><span>GPA</span></a></li>
+        <li><a href="contact.html" data-page="contact"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 7l9 6 9-6"/></svg><span>Contact</span></a></li>
+        <li><a href="about.html" data-page="about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg><span>About</span></a></li>
+    </ul>
+    <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">🌙</button>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <h1 id="greeting">Welcome to StudyHub</h1>
+        <p>Plan your tasks, work in focused sessions and keep an eye on your GPA. Everything stays saved in your browser.</p>
+        <a href="tasks.html" class="btn">Add a task</a>
+        <a href="timer.html" class="btn ghost">Start a focus session</a>
+      </div>
+      <aside class="note" aria-label="Today">
+        <div class="weekday" id="noteWeekday">Today</div>
+        <div class="date"><span class="day" id="noteDay">--</span><span class="month" id="noteMonth"></span></div>
+        <ul>
+          <li><span>Due today</span><b id="noteDue">0</b></li>
+          <li class="alert-line"><span>Overdue</span><b id="noteOverdue">0</b></li>
+          <li><span>Focus sessions</span><b id="noteFocus">0</b></li>
+        </ul>
+      </aside>
+
+    </section>
+
+    <h2>Your progress</h2>
+    <section class="grid cols-4" aria-label="Statistics">
+      <div class="card stat"><div class="num" id="statPending">0</div><div class="label">Pending tasks</div></div>
+      <div class="card stat"><div class="num" id="statDone">0</div><div class="label">Completed tasks</div></div>
+      <div class="card stat"><div class="num" id="statFocus">0</div><div class="label">Focus sessions today</div></div>
+      <div class="card stat"><div class="num" id="statGpa">--</div><div class="label" id="statGpaLabel">Latest GPA</div></div>
+    </section>
+
+    <section class="grid cols-2" style="margin-top: 20px;">
+      <div class="card">
+        <h2>Up next</h2>
+        <ul class="task-list" id="upNext"></ul>
+      </div>
+      <div class="card">
+        <h2>Thought for today</h2>
+        <p class="quote" id="quoteText"></p>
+      </div>
+    </section>
+
+    <h2 style="margin-top: 40px;">What you can do</h2>
+    <section class="grid cols-3">
+      <article class="card feature">
+        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 12l3 3 5-6"/></svg></span>
+        <h3>Task Manager</h3>
+        <p>Add, edit, search and filter tasks by priority and due date.</p>
+        <a href="tasks.html" class="btn small">Open tasks</a>
+      </article>
+      <article class="card feature">
+        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></span>
+        <h3>Focus Timer</h3>
+        <p>Work in focused bursts with automatic short and long breaks.</p>
+        <a href="timer.html" class="btn small">Open timer</a>
+      </article>
+      <article class="card feature">
+        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-5 9 5-9 5z"/><path d="M7 12v5c3 2 7 2 10 0v-5"/></svg></span>
+        <h3>GPA Calculator</h3>
+        <p>Calculate your GPA on a 10-point or 4-point scale.</p>
+        <a href="gpa.html" class="btn small">Open calculator</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    &copy; <span id="year">2026</span> StudyHub &middot; Web Development Mini-Project &middot; HTML, CSS &amp; JavaScript
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
